@@ -1,40 +1,27 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="100%" alt="Renderizado 3D espacial" />
+<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="85%" alt="Renderizado 3D" />
 
-<hr />
+<br />
 
-<h3>🌐 Elige tu idioma | Selecciona tu idioma</h3>
+<svg width="100%" height="95" viewBox="0 0 820 95" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="sombra3d" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="3" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
 
-<p>
-  ▶ 🇪🇸 <b>Español</b> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ 🇧🇷 <b>Portugués</b> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ 🇺🇸 <b>Inglés</b>
-</p>
+  <g filter="url(#sombra3d)">
+    <text x="410" y="54" text-anchor="middle" fill="#e2e8f0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" letter-spacing="0.5">
+      "Ano passado eu morri, mas esse ano eu não morro."
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0; 0,4; 0,0" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="letter-spacing" values="0.5px; 1.8px; 0.5px" dur="4.5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
 
-<hr />
+<br /><br /><br /><br />
 
-<h2>Desarrolladora en Formación</h2>
-<p><i>Estudiando <b>Java</b>, <b>JavaScript</b>, <b>CSS</b> y <b>HTML</b></i></p>
-
-<img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=E5E7EB" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=E5E7EB" alt="JavaScript" />
-<img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=E5E7EB" alt="CSS3" />
-<img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E5E7EB" alt="HTML5" />
-
-<hr />
-
-<h3>Tecnologías en Estudio</h3>
-
-<p>
-  <b>▶ Java:</b> Lógica de programación, programación orientada a objetos y desarrollo de aplicaciones.<br />
-  <b>▶ JavaScript:</b> Interactividad, manipulación del DOM y comportamiento web.<br />
-  <b>▶ CSS:</b> Diseño visual, distribución y estilos responsivos.<br />
-  <b>▶ HTML:</b> Estructura semántica de páginas e interfaces web.
-</p>
-
-<hr />
-
-<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="100%" height="36" alt="Barra decorativa 3D" />
-
-<sub>✦ Java • JavaScript • CSS • HTML ✦</sub>
+<sub><b>Agatha</b></sub>
 
 </div>

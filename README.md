@@ -2,10 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="85%" alt="Foto da Lua em 3D" />
 
-<br />
-
-<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-
 <br /><br />
 
 <p>
@@ -24,7 +20,7 @@
 <img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=E5E7EB" alt="Java" />
 <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=E5E7EB" alt="JavaScript" />
 <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E5E7EB" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=E5E7EB" alt="CSS3" />
+<img src="https://img.shields.io/badge/CSS-111827?style=for-the-badge&logo=css&logoColor=E5E7EB" alt="CSS" />
 
 <br /><br />
 

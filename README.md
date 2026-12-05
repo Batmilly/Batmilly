@@ -1,38 +1,23 @@
 <div align="center">
 
-# 🌑 AGATHA • ASTRONOMIA
+<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="85%" alt="Renderização 3D" />
 
-### *Observando o cosmos, estrelas e luas enquanto construo código*
+# Desenvolvedora em Formação
 
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=FBBF24)
-![Spring](https://img.shields.io/badge/Java_Spring-161B22?style=for-the-badge&logo=spring&logoColor=86EFAC)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=93C5FD)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=C4B5FD)
+Estudando **Java**, **JavaScript**, **CSS** e **HTML**
+
+![Java](https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=E5E7EB)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=E5E7EB)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=E5E7EB)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E5E7EB)
 
 </div>
 
 ---
 
-### 🔭 Sobre Mim
+## Tecnologias em Estudo
 
-Olá! Sou a **Agatha**, apaixonada por **astronomia** — especialmente luas, crateras, estrelas e o céu noturno — e em constante evolução na programação.
-
-* 🌑 **Astronomia:** Fascínio por luas, fases lunares, estrelas e profundidade espacial.
-* 💻 **Em estudo:** **Java**, **Java Spring**, **HTML** e **CSS**.
-* ✨ **Foco:** Aprender a desenvolver sistemas e páginas com organização e identidade.
-
----
-
-### 🌌 Céu & Código
-
-| Elemento | Na Astronomia | No Desenvolvimento |
-| :--- | :--- | :--- |
-| **Lua** | Reflete a luz e guia marés com equilíbrio | Base estável para estruturar aplicações |
-| **Estrelas** | Pontos de luz em diferentes distâncias | Componentes e ideias que dão brilho ao projeto |
-| **Órbita** | Movimento contínuo no espaço | Fluxo lógico de dados e rotas |
-
----
-
-<div align="center">
-  <sub>✦ Agatha • Astronomia, Java, Spring, HTML & CSS ✦</sub>
-</div>
+* **Java** — Lógica de programação, orientação a objetos e desenvolvimento de aplicações.
+* **JavaScript** — Interatividade, manipulação de elementos e comportamento na web.
+* **CSS** — Estilização, layout responsivo e identidade visual.
+* **HTML** — Estruturação semântica de páginas e interfaces web.

@@ -1,27 +1,33 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="85%" alt="Renderizado 3D" />
+<img src="https://raw.githubusercontent.com/Batmilly/Batmilly/main/IMG_8775.jpeg" width="85%" alt="Foto da Lua em 3D" />
 
 <br />
 
-<svg width="100%" height="95" viewBox="0 0 820 95" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <filter id="sombra3d" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="3" flood-color="#000000" flood-opacity="0.75"/>
-    </filter>
-  </defs>
+<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 
-  <g filter="url(#sombra3d)">
-    <text x="410" y="54" text-anchor="middle" fill="#e2e8f0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" letter-spacing="0.5">
-      "Ano passado eu morri, mas esse ano eu não morro."
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0; 0,4; 0,0" dur="4.5s" repeatCount="indefinite"/>
-      <animate attributeName="letter-spacing" values="0.5px; 1.8px; 0.5px" dur="4.5s" repeatCount="indefinite"/>
-    </text>
-  </g>
-</svg>
+<br /><br />
 
-<br /><br /><br /><br />
+<p>
+  <b>🌐 Elige tu idioma / Selecciona tu idioma</b><br />
+  ▶ 🇪🇸 <b>Español</b> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ 🇧🇷 <b>Portugués</b> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ 🇺🇸 <b>Inglés</b>
+</p>
 
-<sub><b>Agatha</b></sub>
+<p><i>"Y si mañana me voy, que sepan que viví como quise"</i></p>
+
+<br />
+
+<p><i>"Ano passado eu morri, mas esse ano eu não morro."</i> — <b>Belchior</b></p>
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=E5E7EB" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=E5E7EB" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E5E7EB" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=E5E7EB" alt="CSS3" />
+
+<br /><br />
+
+<sub>✦ Agatha ✦</sub>
 
 </div>
